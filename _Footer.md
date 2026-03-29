@@ -1,19 +1,4 @@
-OpenMac is a lightweight system that transforms supported Macs (2012–2026) into fully functional external displays. It reuses your Mac’s original screen, speakers, and cooling system to create a clean, all-in-one display solution for modern devices.
 
-Instead of letting old Macs collect dust, OpenMac gives them a second life as high-quality monitors with built-in audio and thermal management.
-
-What It Does
-
-Converts your Mac into an external display
-Uses the original Apple display panel (high resolution & color accuracy)
-Outputs audio through built-in speakers
-Keeps the original fan system active for proper cooling
-Works with PCs, consoles, and other video sources (depending on input method)
-
-Supported Devices
-
-iMac (2012–2026)
-MacBook (2012–2026, limited support depending on model)
 
 Note: Compatibility may vary based on internal hardware and display connectors.
 
